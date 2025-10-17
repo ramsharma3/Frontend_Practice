@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Gride</title>
+    <style>
+        .container {
+            border: 2px solid grey;
+            background-color: rgb(97, 69, 123);
+            height: 97vh;
+            display: grid;
+            grid-template-areas: "header header header"
+                                   "nav nav login"
+                                   "article article"
+                                   "footer footer footer";
+            
+
+
+
+
+        }
+
+        .box {
+            border: 2px solid rgb(146, 104, 90);
+            background-color: antiquewhite;
+
+
+            height: 30px;
+            width: 30px;
+            margin: 4px;
+            padding: 4px;
+
+
+        }
+        .box1{
+            grid-area: header;
+            background-color: rgb(234, 165, 105);
+
+            
+        }
+        .box2{
+            grid-area: nav;
+            background-color:rgb(224, 135, 57) ;
+        }
+        .box3{
+            grid-area: login;
+            background-color:rgb(227, 131, 46) ;
+            
+        }
+        .box4{
+            grid-area: article;
+            background-color: rgb(227, 129, 44);
+        }
+        .box5{
+            grid-area: footer;
+            background-color: rgb(174, 87, 12);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div class="box box5">5</div>
+    </div>
+</body>
+
+</html>

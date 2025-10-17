@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z-index</title>
+    <style>
+        .parent{
+            border: 2px solid black;
+            margin: 20px;
+            padding : 40px
+        }
+        .box {
+            border: 1px solid red;
+            padding: 4px;
+            position: relative;
+            padding: 4px;
+            height: 40px;
+            width: 60vw;
+
+
+        }
+        .Boxy{
+            border: 2px solid blue;
+            position: relative;
+            height: 100 vw;
+            width: 100%;
+            padding: 40%;
+        }
+
+        .box1 {
+            background-color: antiquewhite;
+            padding: 40px;
+
+        }
+
+        .box2 {
+            background-color: rgb(255, 196, 196);
+            top: 34px;
+            position: sticky;
+            left: 100px;
+            padding: 40px;
+            z-index: 1;
+
+
+        }
+
+        .box4 {
+            background-color: rgb(31, 26, 20);
+            padding: 40px;
+
+        }
+
+        .box3 {
+            background-color: rgb(48, 37, 144);
+            padding: 40px;
+
+
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="box box1">I am the box</div>
+        <div class="box box2">I am the box</div>
+        <div class="box box3">I am the box but I the only fixed one ahaha</div>
+        <div class="box box4">I am the box</div>
+    </div>
+    <div class="Boxy">
+        Another one
+    </div>
+</body>
+</body>
+
+</html>

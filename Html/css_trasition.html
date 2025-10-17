@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Transition</title>
+    <style>
+        .containner{
+            border: 2px solid grey;
+            border-radius: 2px;
+            background-color: blanchedalmond;
+            height: 60vh;
+            padding : 3px;
+
+        }
+        
+        .box{
+            border: 2px solid gray;
+            border-radius: 2px;
+            padding: 3px;
+
+            height: 40px;
+            background-color: palegreen;
+            width: 40px;
+            
+            transition-property: transform ;
+            transition-duration: 3s ;
+            transition-delay: 1s ;
+            transition-timing-function: ease-out ;
+
+
+        }
+        .translate{
+            transform: translateX(10vw) translateY(10vh);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="containner">
+        <div class="box translate">Hello!!</div>
+    </div>
+</body>
+</html>

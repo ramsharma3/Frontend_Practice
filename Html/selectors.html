@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+    <style>
+        .box1:first-child{
+            border: 2px solid green;
+            background-color: bisque;
+
+
+        }
+        .box1:second-child{
+            padding : 4px;
+            margin-top: 4px;
+        }
+        
+        .boxes::after{
+            content: "Boom Boom Chao";
+
+        }
+        ::selection{
+            color:aquamarine;
+            background-color: gray;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box1">I am a division 1st</div>
+        <div class="box2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro perferendis rerum quidem.</div>
+        <div class="box3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis aperiam error sed, harum
+            debitis rem voluptas inventore, perspiciatis culpa quisquam quam beatae dignissimos!</div>
+    </div>
+</body>
+
+</html>
