@@ -1,0 +1,34 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchronous</title>
+</head>
+<body>
+    <h1>Ab to mere sath mera mann</h1>
+    <button class="bt1">Start</button>
+    <button class="bt">Stop</button>
+    <script>
+        
+        
+        let start;
+        document.querySelector(".bt1").addEventListener("click", function(){
+            start = setInterval(() => {
+                console.log("The game is begin");
+            
+            
+        }, 2000);
+        });
+        document.querySelector(".bt").addEventListener("click",function(){
+            clearInterval(start);
+            console.log("And I stop it");
+            
+        });
+
+    </script>
+
+</body>
+</html>

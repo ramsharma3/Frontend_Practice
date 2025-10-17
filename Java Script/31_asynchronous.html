@@ -1,0 +1,29 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchronous</title>
+</head>
+<body>
+    <h1>Me vs mera Ye mann</h1>
+    <button class="bt">Stop</button>
+    <script>
+        const mann = function() {
+            document.querySelector("h1").textContent = "Nhi me or mera mann";
+        }
+        setTimeout(() => {
+            console.log("Mera Mann ye kahane laga")
+        }, 3000);
+        const stop = setTimeout(mann,4000);
+        document.querySelector(".bt").addEventListener("click",function(){
+            clearTimeout(stop);
+            console.log("The change in text is stopped");
+
+        })
+    </script>
+
+</body>
+</html>

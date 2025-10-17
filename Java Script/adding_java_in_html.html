@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>
+            Adding javascript in html
+        </title>
+        <script>
+            window.alert("Boom BOOm Chao!!")
+            function myFirstFun(){
+                document.getElementById("Demo").innerHTML = "Your are awefull";
+            }
+            function print(){
+                window.print()
+            }
+            
+        </script>
+    </head>
+    <body style="background-color: antiquewhite;">
+        <h2 class="Dummy">
+            This for you 
+        </h2>
+        <h3 id = "Demo" , style="color: gray;">
+            Hey cutie want to say something
+        </h3>
+        <button type="button" onclick="myFirstFun()">
+            Click here to see the reality
+        </button>
+
+    </body>
+    <footer>
+        <button onclick="window.print()">
+            print
+        </button>
+    </footer>
+</html>

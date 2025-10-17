@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document object Manipulation part 4th</title>
+  </head>
+  <body style="background-color: #212121; color: #ffff">
+    <ul class="lang">
+      <li>JavaScript</li>
+    </ul>
+  </body>
+
+  <script>
+    function addLanguage(Lang) {
+      const li = document.createElement("li");
+      li.innerHTML = `${Lang}`;
+      document.querySelector(".lang").append(li);
+    }
+    addLanguage("Python");
+    addLanguage("Java");
+
+    function addul(li) {
+      // This is a optimised method comparatively
+      const l = document.createElement("li");
+      l.appendChild(document.createTextNode(li));
+      document.querySelector(".lang").append(l);
+    }
+    addul("MongoDB");
+    addul("Scum");
+
+    // for change the content
+
+    // Selecting the second "li" element correctly and replacing it
+    const changing_li = document.querySelector("li:nth-child(2)"); // Correct selector
+    const new_li = document.createElement("li");
+    new_li.textContent = "React JS";
+    changing_li.replaceWith(new_li);
+
+    // Changing the first element in the "li" list
+    const first_lang = document.querySelector("li:first-child"); // Correct selector
+    first_lang.outerHTML = "<li> TypeScript </li>";
+
+    // For removing list
+
+    const last_lang = document.querySelector("li:last-child");
+    last_lang.remove();
+  </script>
+</html>
